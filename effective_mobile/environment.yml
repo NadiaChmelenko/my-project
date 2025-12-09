@@ -1,0 +1,15 @@
+channels:
+  - conda-forge
+  - microsoft
+  - defaults
+
+name: playwright_autotests
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - pytest
+      - pytest-playwright
+      - playwright
+      - allure-pytest
+      - flake8
